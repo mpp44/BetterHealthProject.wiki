@@ -16,6 +16,9 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 
 | Team Member  | Overall Task Desription  |  
 |---|---|
-| XXXXX  | Task Description  |   
-| XXXXX |  Task Description |  
-| XXXXX |  Task Description |  
+| Moha  | Pacient Sol·licita una cita #1  |   
+| Maria | Sistema mostra els horaris disponibles #2 |  
+| Marçal | Pacient reserva una cita #3 |  
+| Moha | Sistema Envía missatge de confirmació al pacient #4 |  
+| Maria | Pacient Modifica Cita #5 |  
+| Marçal | Pacient cancel·la cita #6 |  
