@@ -1,10 +1,10 @@
-# Sprint Planing Title (YY-MM-YYYY)
+# Sprint 1 Gestió de cites (24-04-2025)
 
 | Assistant  | Role  |  
 |---|---|
-| XXXXX  | Developer  |   
-| XXXXX |  Front-End Expert |  
-| XXXXX |  Scrum Master |  
+| Mohamed Largo  | Developer  |   
+| Maria Azcona |  Front-End Expert |  
+| Marçal Piró |  Scrum Master |  
 
 
 ## Spring Planing Overview
