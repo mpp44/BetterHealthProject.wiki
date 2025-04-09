@@ -1,24 +1,35 @@
-# Sprint 1 Gestió de cites (24-04-2025)
+# 👨🏻‍⚕️ 𝗕𝗲𝘁𝘁𝗲𝗿 𝗛𝗲𝗮𝗹𝘁𝗵 𝗖𝗹𝗶𝗻𝗶𝗰: 𝗦𝗖𝗥𝗨𝗠 𝗠𝗮𝗻𝗮𝗴𝗲𝗺𝗲𝗻𝘁 👩🏻‍⚕️
 
-| Assistant  | Role  |  
-|---|---|
-| Mohamed Largo  | Developer  |   
-| Maria Azcona |  Front-End Expert |  
-| Marçal Piró |  Scrum Master |  
+<hr />
+
+## SPRINT 1 : Reservation, modification and cancellation of appointment.
+### 1. 🗓️: Sprint Planning
+- [Sprint Planning 24/04/2025](https://github.com/mpp44/BetterHealthProject/wiki/SprintPlanning24042025)
+
+### 2. 📋: Daily Meetings
+- [Daily Meeting 25/03/2025](https://github.com/mpp44/BetterHealthProject/wiki/DailyMeeting25032025)
+- [Daily Meeting 27/03/2025](https://github.com/mpp44/BetterHealthProject/wiki/DailyMeeting27032025)
+- [Daily Meeting 08/04/2025](https://github.com/mpp44/BetterHealthProject/wiki/DailyMeeting08042025)
 
 
-## Spring Planing Overview
+### 3. 🔚: Sprint Review
+- Review TODO
 
-![image](https://github.com/user-attachments/assets/e1d4d7d3-d81e-4640-805a-da800a37b8c8)
-![image](https://github.com/user-attachments/assets/051b3615-1611-46e7-9aa7-83bbd9337e7a)
+### 4. 🔄️: Sprint Retrospective
+- Retrospective TODO
 
-Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
+<hr />
 
-| Team Member  | Overall Task Desription  |  
-|---|---|
-| Moha  | Pacient Sol·licita una cita #1  |   
-| Maria | Sistema mostra els horaris disponibles #2 |  
-| Marçal | Pacient reserva una cita #3 |  
-| Moha | Sistema Envía missatge de confirmació al pacient #4 |  
-| Maria | Pacient Modifica Cita #5 |  
-| Marçal | Pacient cancel·la cita #6 |  
+
+## SPRINT 2 : Billing.
+### 1. Sprint Planning
+- Sprint Planning TODO
+
+### 2. Daily Meetings
+- Daily Meeting TODO
+
+### 3. Sprint Review
+- Review TODO
+
+### 4. Sprint Retrospective
+- Retrospective TODO
