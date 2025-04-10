@@ -4,7 +4,7 @@
 
 ## SPRINT 1 : Reservation, modification and cancellation of appointment.
 ### 1. 🗓️: Sprint Planning
-- [Sprint Planning 24/04/2025](https://github.com/mpp44/BetterHealthProject/wiki/SprintPlanning24042025)
+- [Sprint Planning 25/03/2025](https://github.com/mpp44/BetterHealthProject/wiki/SprintPlanning24042025)
 
 ### 2. 📋: Daily Meetings
 - [Daily Meeting 25/03/2025](https://github.com/mpp44/BetterHealthProject/wiki/DailyMeeting25032025)
