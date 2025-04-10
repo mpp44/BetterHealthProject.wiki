@@ -1,4 +1,4 @@
-# Sprint 1 Gestió de cites (24-04-2025)
+# Sprint 1 Gestió de cites (25-03-2025)
 
 | Assistant  | Role  |  
 |---|---|
