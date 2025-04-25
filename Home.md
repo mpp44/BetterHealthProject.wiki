@@ -12,6 +12,7 @@
 - [Daily Meeting 08/04/2025](https://github.com/mpp44/BetterHealthProject/wiki/DailyMeeting08042025)
 - [Daily Meeting 10/04/2025](https://github.com/mpp44/BetterHealthProject/wiki/DailyMeeting10042025)
 - [Daily Meeting 22/04/2025](https://github.com/mpp44/BetterHealthProject/wiki/DailyMeeting22042025)
+- [Daily Meeting 24/04/2025](https://github.com/mpp44/BetterHealthProject/wiki/DailyMeeting24042025)
 
 
 
