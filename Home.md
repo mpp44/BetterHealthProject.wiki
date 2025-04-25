@@ -20,7 +20,7 @@
 - [Review Meeting 25/04/2025](https://github.com/mpp44/BetterHealthProject/wiki/SprintReview25042025)
 
 ### 4. 🔄️: Sprint Retrospective
-- Retrospective TODO
+- [Retrospective](https://github.com/mpp44/BetterHealthProject/wiki/SprintRetrospective25042025)
 
 <hr />
 
