@@ -13,12 +13,14 @@
 
 
 ## Problems/Difficulties
+API Integration Incomplete
+Render Deployment Error
+Interface Quality
 
-No problem has been detected.
 
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| D | Define the structure of the development environment | Moha | 08-05-2025 |
-| D | Define the structure of the Django project | Maria | 08-05-2025 |
-| T | Monitor sprint progress | Marçal | 08-05-2025 |
+| T | Render Deployment Fix | Moha | 25-04-2025 |
+| T | Define the structure of the API integration | Maria | 25-04-2025 |
+| D | Interface | Marçal | 08-05-2025 |
