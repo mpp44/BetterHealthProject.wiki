@@ -25,15 +25,15 @@
 <hr />
 
 
-## SPRINT 2 : Billing.
-### 1. Sprint Planning
+## SPRINT 2 : Invoice, Insurance Validation, Administration Dashboards.
+### 1. 🗓️: Sprint Planning
 - Sprint Planning TODO
 
-### 2. Daily Meetings
+### 2. 📋: Daily Meetings
 - Daily Meeting TODO
 
-### 3. Sprint Review
+### 3. 🔚: Sprint Review
 - Review TODO
 
-### 4. Sprint Retrospective
+### 4. 🔄️: Sprint Retrospective
 - Retrospective TODO
