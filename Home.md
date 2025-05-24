@@ -38,7 +38,7 @@
 - [Daily Meeting 20/05/2025](https://github.com/mpp44/BetterHealthProject/wiki/DailyMeeting20052025)
 
 ### 3. 🔚: Sprint Review
-- Review TODO
+- [Review Meeting 22/05/2025](https://github.com/mpp44/BetterHealthProject/wiki/SprintReview22052025)
 
 ### 4. 🔄️: Sprint Retrospective
-- Retrospective TODO
+- [Retrospective](https://github.com/mpp44/BetterHealthProject/wiki/SprintRetrospective22052025)
