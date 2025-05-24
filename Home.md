@@ -30,7 +30,12 @@
 - Sprint Planning TODO
 
 ### 2. 📋: Daily Meetings
-- Daily Meeting TODO
+- [Daily Meeting 29/04/2025](https://github.com/mpp44/BetterHealthProject/wiki/DailyMeeting29042025)
+- [Daily Meeting 06/05/2025](https://github.com/mpp44/BetterHealthProject/wiki/DailyMeeting06052025)
+- [Daily Meeting 08/05/2025](https://github.com/mpp44/BetterHealthProject/wiki/DailyMeeting08052025)
+- [Daily Meeting 13/05/2025](https://github.com/mpp44/BetterHealthProject/wiki/DailyMeeting13052025)
+- [Daily Meeting 15/05/2025](https://github.com/mpp44/BetterHealthProject/wiki/DailyMeeting13052025)
+- [Daily Meeting 20/05/2025](https://github.com/mpp44/BetterHealthProject/wiki/DailyMeeting20052025)
 
 ### 3. 🔚: Sprint Review
 - Review TODO
