@@ -27,7 +27,7 @@
 
 ## SPRINT 2 : Invoice, Insurance Validation, Administration Dashboards.
 ### 1. 🗓️: Sprint Planning
-- Sprint Planning TODO
+- [Sprint Planning 29/04/2025](https://github.com/mpp44/BetterHealthProject/wiki/SprintPlanning29042025) 
 
 ### 2. 📋: Daily Meetings
 - [Daily Meeting 29/04/2025](https://github.com/mpp44/BetterHealthProject/wiki/DailyMeeting29042025)
